@@ -13,6 +13,10 @@ More at **[r-j.no](https://r-j.no/?sprak=en)**.*
 |---|---|---|
 | ◫ | **[RJFile](https://github.com/runej42-stack/rjfile)** · [last ned](https://github.com/runej42-stack/rjfile/releases/latest/download/RJFile.exe) | Windows-program som åpner tegninger, PDF-er, modeller, Word, tabeller og e-post i ett vindu · *Windows program that opens drawings, PDFs, models, Word, spreadsheets and e-mail in one window* |
 | ↯ | **[Elverktøy](https://github.com/runej42-stack/elverktoy)** · [åpne appen](https://r-j.no/elverktoy/) | Kalkulatorer og oppslag for norske elektrikere, bygget på NEK 400:2026 · *Calculators and reference for Norwegian electricians* |
+| ▦ | **[RJ Sudoku](https://github.com/runej42-stack/sudoku)** · [spill](https://r-j.no/sudoku/) | Sudoku med fem nivåer, dagens oppgave og hint som forklarer · *Sudoku with five levels, a daily puzzle and hints that explain* |
+| ⚅ | **[RJ Ludo](https://github.com/runej42-stack/ludo)** · [spill](https://r-j.no/ludo/) | Ludo i 3D for to til fire spillere · *Ludo in 3D for two to four players* |
+| ◐ | **[RJ Reversi](https://github.com/runej42-stack/reversi)** · [spill](https://r-j.no/reversi/) | Reversi i 3D mot fem motstandere eller en venn · *Reversi in 3D against five opponents or a friend* |
+| ✦ | **[Glimt](https://github.com/runej42-stack/glimt)** · [spill](https://r-j.no/glimt/) | En ildflue samler lys i mørke hager · *A firefly gathers light in dark gardens* |
 | ♞ | **[Sjakkmester](https://github.com/runej42-stack/sjakk)** · [spill](https://runej42-stack.github.io/sjakk/) | Sjakk med egen motor, seks nivåer og trener · *Chess with its own engine, six levels and a coach* |
 | ♠ | **[Klondike](https://github.com/runej42-stack/klondike)** · [spill](https://runej42-stack.github.io/klondike/) | Kabal i én fil, virker uten nett · *Solitaire in a single file, works offline* |
 | ⚙ | **[NexusDrive](https://github.com/runej42-stack/nexus-drive)** · [åpne appen](https://runej42-stack.github.io/nexus-drive/) | Motorstyring fra mobilen over Bluetooth · *Motor control from the phone over Bluetooth* |
